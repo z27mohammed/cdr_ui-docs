@@ -11,6 +11,8 @@ A theme is 13 colours, a typeface, a *joint* and five numbers. The joint is the 
 | Pebble | dowel | Fredoka / Baloo Bhaijaan 2 | pink, very round |
 | Slate | butt | Onest / Alexandria | neutral grey, no decoration |
 
+Fredoka does not have all Turkish and Polish letters. In these two languages Pebble uses Baloo Bhaijaan 2 for all texts.
+
 ## Theme studio
 
 `/cedarstudio`, for players with the ace `cdr_ui.studio`:
