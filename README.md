@@ -10,6 +10,8 @@
 
 **Get it:** [Cedar UI in our shop](https://cedarscripts.gumroad.com/l/cdr-ui), €19.99, one key per server, updates included. Questions before you buy: [Discord](https://discord.gg/N7MJxzhPAS).
 
+**[Watch the film on YouTube](https://youtu.be/0Fn4ptUWkQo)**: the real interface on 3D renders.
+
 Our free death screen: [cdr_deathscreen](https://github.com/z27mohammed/cdr_deathscreen) (MIT)
 
 A complete interface kit for FiveM: one design, one API, for your own scripts and for scripts that already use ox_lib, QBCore or ESX interfaces.
